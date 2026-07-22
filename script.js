@@ -56,18 +56,20 @@ window.addEventListener('scroll', () => {
     let current = '';
     sections.forEach(section => {
         const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        if (pageYOffset >= sectionTop - 100) {
+        if (window.pageYOffset >= sectionTop - 100) {
             current = section.getAttribute('id');
         }
     });
 
-    navAnchors.forEach(a => {
-        a.classList.remove('active');
-        if (a.getAttribute('href').includes(current)) {
-            a.classList.add('active');
-        }
-    });
+    if (current) {
+        navAnchors.forEach(a => {
+            a.classList.remove('active');
+            const href = a.getAttribute('href');
+            if (href && href.includes(current)) {
+                a.classList.add('active');
+            }
+        });
+    }
 });
 
 // Scroll Reveal Observer
@@ -106,3 +108,46 @@ toggleBtns.forEach(btn => {
         });
     });
 });
+
+// Project Filtering Logic
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card[data-category]');
+
+filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const category = btn.getAttribute('data-filter');
+
+        projectCards.forEach(card => {
+            const cardCategories = card.getAttribute('data-category').split(' ');
+            if (category === 'all' || cardCategories.includes(category)) {
+                card.style.display = 'flex';
+                card.style.animation = 'fadeIn 0.5s ease forwards';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+});
+
+// Scroll to Top Button Logic
+const scrollTopBtn = document.getElementById('scrollTopBtn');
+if (scrollTopBtn) {
+    window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 250) {
+            scrollTopBtn.classList.add('show');
+        } else {
+            scrollTopBtn.classList.remove('show');
+        }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
+

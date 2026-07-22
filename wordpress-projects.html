@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WordPress Projects | Gracy V</title>
+    <title>Internship & Web Projects | Gracy V</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -22,7 +22,7 @@
             border-radius: 30px;
             overflow: hidden;
             box-shadow: 0 20px 50px rgba(16, 40, 94, 0.08);
-            margin-bottom: 6rem;
+            margin-bottom: 4rem;
             display: flex;
             flex-direction: column;
             border: 1px solid var(--border-color);
@@ -30,19 +30,19 @@
 
         .project-detail-img {
             width: 100%;
-            height: 450px;
+            height: 350px;
             background-size: cover;
             background-position: center;
             border-bottom: 1px solid var(--border-color);
         }
 
         .project-detail-content {
-            padding: 4rem;
+            padding: 3.5rem;
         }
 
         .project-detail-content h2 {
             font-family: var(--font-heading);
-            font-size: 36px;
+            font-size: 32px;
             font-weight: 700;
             color: var(--accent-dark);
             margin-bottom: 1.5rem;
@@ -51,28 +51,40 @@
         }
 
         .project-detail-content p {
-            font-size: 18px;
+            font-size: 17px;
             line-height: 1.9;
-            letter-spacing: 1.4px;
+            letter-spacing: 1.2px;
             color: var(--text-main);
+            margin-bottom: 1.5rem;
+        }
+
+        .project-detail-content ul {
             margin-bottom: 2rem;
+            padding-left: 1.5rem;
+        }
+
+        .project-detail-content ul li {
+            list-style-type: disc;
+            font-size: 1.05rem;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
         }
 
         .tech-list {
             display: flex;
-            gap: 1rem;
-            margin-bottom: 2.5rem;
+            gap: 0.8rem;
+            margin-bottom: 2rem;
             flex-wrap: wrap;
         }
 
         .tech-item {
-            background: #4DA3FF15;
+            background: #0B8E9D15;
             color: var(--accent-blue);
-            padding: 0.6rem 1.5rem;
+            padding: 0.5rem 1.2rem;
             border-radius: 50px;
             font-weight: 700;
-            font-size: 0.9rem;
-            border: 1px solid #4DA3FF30;
+            font-size: 0.85rem;
+            border: 1px solid #0B8E9D30;
         }
 
         .back-btn {
@@ -97,15 +109,15 @@
             }
 
             .project-detail-img {
-                height: 300px;
+                height: 250px;
             }
 
             .project-detail-content {
-                padding: 2.5rem;
+                padding: 2rem;
             }
 
             .project-detail-content h2 {
-                font-size: 2rem;
+                font-size: 1.8rem;
             }
         }
     </style>
@@ -114,7 +126,7 @@
 <body>
     <header>
         <nav>
-            <div class="logo">PORTFOLIO.</div>
+            <div class="logo">GRACY V.</div>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -135,54 +147,209 @@
         <section class="project-detail-section">
             <div class="container">
                 <a href="projects.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Projects</a>
-                <h1 class="v3-title" style="text-align: center; margin-bottom: 4rem;">Internship WordPress Projects</h1>
+                <h1 class="v3-title" style="text-align: center; margin-bottom: 1rem;">Internship & Web Projects</h1>
+                <p style="text-align: center; max-width: 700px; margin: 0 auto 4rem; color: var(--text-main); font-weight: 500;">
+                    Developed during my 6-month internship as Web Developer Intern at <strong>Nafter Web Technologies, Vellore</strong> (Dec 2025 – Jul 2026).
+                </p>
 
-                <!-- Sweet Heaven -->
-                <article class="project-detail-card">
+                <!-- 1. Sweet Heaven -->
+                <article class="project-detail-card" id="sweet-heaven">
                     <div class="project-detail-img"
-                        style="background-image: url('images/sweet_heaven_bakery.png'); background-size: contain; background-repeat: no-repeat; background-color: #3e2723;">
+                        style="background-image: url('images/sweet_heaven_bakery.png'); background-size: cover; background-position: center;">
                     </div>
                     <div class="project-detail-content">
-                        <h2>Sweet Heaven – Bakery Website</h2>
+                        <h2>Sweet Heaven – Bakery E-Commerce Website</h2>
                         <div class="tech-list">
                             <span class="tech-item">WordPress</span>
-                            <span class="tech-item">Elementor</span>
-                            <span class="tech-item">WooCommerce (Basics)</span>
+                            <span class="tech-item">WooCommerce</span>
+                            <span class="tech-item">Elementor Pro</span>
+                            <span class="tech-item">Click to Chat</span>
                             <span class="tech-item">Responsive Design</span>
                         </div>
-                        <p>Sweet Heaven is a delightful bakery website designed to showcase a variety of baked goods,
-                            from cakes to pastries. Built during my internship, this project involved creating a
-                            visually appealing layout that complements the bakery's brand. I used Elementor to build
-                            custom page sections, including a product gallery, a detailed contact page, and an
-                            interactive menu. The site is fully responsive, ensuring a seamless experience for users
-                            browsing on mobile or desktop.</p>
+                        <p>Created and customized a bakery e-commerce website featuring products such as cakes, desserts, and baked goods.</p>
+                        <ul>
+                            <li>Configured product variations (half kg/1 kg, egg/eggless) using WooCommerce.</li>
+                            <li>Customized website design using Elementor and integrated plugins including Click to Chat and Elementor Pro, with a responsive layout across devices.</li>
+                        </ul>
+                        <a href="https://byteskew.com/web%20tech/" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Website</a>
                     </div>
                 </article>
 
-                <!-- Call Taxi -->
-                <article class="project-detail-card">
+                <!-- 2. Redoyoou Shopify -->
+                <article class="project-detail-card" id="redoyoou">
                     <div class="project-detail-img"
-                        style="background-image: url('images/call_taxi.png'); background-size: contain; background-repeat: no-repeat; background-color: #fdd835;">
+                        style="background-image: url('images/redoyoou_shopify.png'); background-size: cover; background-position: center;">
                     </div>
                     <div class="project-detail-content">
-                        <h2>Call Taxi – Service Website</h2>
+                        <h2>Redoyoou – Shopify T-Shirt E-Commerce Website</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">Shopify</span>
+                            <span class="tech-item">Storefront Design</span>
+                            <span class="tech-item">Navigation Setup</span>
+                            <span class="tech-item">E-Commerce Config</span>
+                        </div>
+                        <p>Individually developed and customized a client Shopify t-shirt e-commerce website, including storefront design, navigation, and product-related sections.</p>
+                        <ul>
+                            <li>Set up e-commerce store configuration and customized website pages according to project requirements.</li>
+                            <li>Implemented responsive website presentation for a consistent shopping experience across devices.</li>
+                        </ul>
+                        <a href="https://redoyoou.com/" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Website</a>
+                    </div>
+                </article>
+
+                <!-- 3. Clowak Innovations -->
+                <article class="project-detail-card" id="clowak">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/clowak_innovations.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Clowak Innovations – Business Landing Page</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">AI-Assisted Tools</span>
+                            <span class="tech-item">Netlify Deployment</span>
+                            <span class="tech-item">Landing Page UI</span>
+                        </div>
+                        <p>Individually created and developed a responsive business landing page, including layout, sections, and content presentation.</p>
+                        <ul>
+                            <li>Used AI-assisted website development tools throughout the development process.</li>
+                            <li>Deployed the landing page using Netlify, where it is currently hosted.</li>
+                        </ul>
+                        <a href="http://clowakinnovations.com" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Website</a>
+                    </div>
+                </article>
+
+                <!-- 4. Enset Farm -->
+                <article class="project-detail-card" id="enset-farm">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/enset_farm.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Enset Farm – Business Landing Page</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">WordPress</span>
+                            <span class="tech-item">AI-Assisted Dev</span>
+                            <span class="tech-item">Netlify</span>
+                        </div>
+                        <p>Individually created and developed a responsive business landing page, including layout, sections, and content presentation.</p>
+                        <ul>
+                            <li>Used AI-assisted website development tools throughout the development process.</li>
+                            <li>Deployed the landing page using Netlify, where it is currently hosted.</li>
+                        </ul>
+                        <a href="http://ensectfarm.com" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Website</a>
+                    </div>
+                </article>
+
+                <!-- 5. Client Portfolio Websites -->
+                <article class="project-detail-card" id="client-portfolio">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/client_portfolio.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Client Portfolio Websites</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">WordPress</span>
+                            <span class="tech-item">Personal Branding</span>
+                            <span class="tech-item">Netlify</span>
+                        </div>
+                        <p>Designed and developed responsive portfolio websites individually for personal branding and a client (friend) requirement.</p>
+                        <ul>
+                            <li>Created sections for projects, skills, education, experience, and contact information, with layouts customized to each user's needs.</li>
+                        </ul>
+                        <a href="https://gunasekarme.netlify.app" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Portfolio</a>
+                    </div>
+                </article>
+
+                <!-- 6. Zway Taxi -->
+                <article class="project-detail-card" id="zway-taxi">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/zway_taxi.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Zway Taxi – Taxi Service Website</h2>
                         <div class="tech-list">
                             <span class="tech-item">WordPress</span>
                             <span class="tech-item">Theme Customization</span>
-                            <span class="tech-item">Booking Form</span>
-                            <span class="tech-item">SEO Basics</span>
+                            <span class="tech-item">Booking Flow</span>
+                            <span class="tech-item">WhatsApp API Integration</span>
                         </div>
-                        <p>Call Taxi is a professional service-oriented website developed for a local taxi business. The
-                            primary focus of this project was usability and quick access to information. I implemented a
-                            streamlined booking request system and integrated Google Maps for easy location tracking.
-                            The project helped me sharpen my skills in theme customization and plugin integration,
-                            ensuring that the final product met the client's business needs while maintaining a clean,
-                            modern aesthetic.</p>
+                        <p>A service-oriented taxi booking website designed to streamline transportation requests for customers.</p>
+                        <ul>
+                            <li>Created a taxi service website featuring vehicle categories (Sedan, SUV, MUV) and tariff sections.</li>
+                            <li>Implemented pickup/drop location functionality, distance-based fare, and booking flow with WhatsApp booking.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- 7. Vision One -->
+                <article class="project-detail-card" id="vision-one">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/vision_one.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Vision One – EMS & Help Portal</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">Web Development</span>
+                            <span class="tech-item">Interface Customization</span>
+                            <span class="tech-item">EMS Help Portal</span>
+                        </div>
+                        <p>Contributed to selected sections of the website, assisting with the customization and development of assigned components and interface sections.</p>
+                    </div>
+                </article>
+
+                <!-- 8. Multimodal AI Telehealth Platform -->
+                <article class="project-detail-card" id="telehealth">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/project_telehealth.jpg'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Multimodal AI Telehealth Platform (MCA Final-Year Project)</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">Python</span>
+                            <span class="tech-item">Flask</span>
+                            <span class="tech-item">TensorFlow</span>
+                            <span class="tech-item">MySQL</span>
+                            <span class="tech-item">Scikit-learn</span>
+                        </div>
+                        <p>Academic project focused on an AI-driven telehealth consultation platform using Python, Flask, MySQL, TensorFlow, and Scikit-learn.</p>
+                        <ul>
+                            <li>Supports text and voice-based symptom entry, with speech-to-text conversion for voice input.</li>
+                            <li>Analyzes symptoms to recommend suitable medical specialists using Med-BERT sentiment analysis.</li>
+                            <li>Includes appointment booking with accept/reject/reschedule options for doctors, video consultation, prescription sharing, and medication reminders.</li>
+                            <li>Designed with distinct user roles for Patient, Doctor, and Admin.</li>
+                        </ul>
+                        <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+                            <a href="https://github.com/gracy140804/multimodel_ai_telehealth" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fab fa-github"></i> GitHub Repository</a>
+                            <a href="telehealth-project.html" class="btn secondary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fas fa-file-alt"></i> Detailed Architecture Page</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Personal Portfolio -->
+                <article class="project-detail-card" id="personal-portfolio">
+                    <div class="project-detail-img"
+                        style="background-image: url('images/portfolio_new.png'); background-size: cover; background-position: center;">
+                    </div>
+                    <div class="project-detail-content">
+                        <h2>Personal Portfolio Website</h2>
+                        <div class="tech-list">
+                            <span class="tech-item">HTML5</span>
+                            <span class="tech-item">CSS3</span>
+                            <span class="tech-item">JavaScript</span>
+                            <span class="tech-item">GitHub Pages</span>
+                        </div>
+                        <p>Designed and built my responsive personal portfolio website from scratch to showcase my web development skills, internship experience, credentials, and live projects.</p>
+                        <ul>
+                            <li>Created custom layout sections for Projects, Skills, Education, Internship Experience, and Contact information.</li>
+                            <li>Implemented interactive filtering tabs for projects and modern responsive design.</li>
+                        </ul>
+                        <a href="https://gracy140804.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem;"><i class="fas fa-external-link-alt"></i> Visit Live Portfolio</a>
                     </div>
                 </article>
             </div>
         </section>
     </main>
+
+    <button id="scrollTopBtn" title="Scroll to Top"><i class="fas fa-arrow-up"></i></button>
 
     <footer>
         <p>&copy; 2026 Gracy V. All rights reserved.</p>
@@ -192,3 +359,4 @@
 </body>
 
 </html>
+
