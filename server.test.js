@@ -34,6 +34,9 @@ test('serves index.html, static assets, and subpages while blocking server files
     const resumeRes = await fetch(`${baseUrl}/assets/aistudio/Gracy_V_Resume_ee27b7e2.pdf`);
     assert.equal(resumeRes.status, 200);
 
+    const staticResumeRes = await fetch(`${baseUrl}/assets/Gracy_V_Resume.pdf`);
+    assert.equal(staticResumeRes.status, 200);
+
     const imgRes = await fetch(`${baseUrl}/images/wordpress-profile.jpg`);
     assert.equal(imgRes.status, 200);
 
