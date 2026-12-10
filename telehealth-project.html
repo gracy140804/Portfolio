@@ -2,326 +2,151 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Telehealth | Project Details</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .telehealth-hero {
-            padding: 10rem 10% 6rem;
-            background: linear-gradient(135deg, var(--white) 0%, var(--primary-bg) 100%);
-            text-align: center;
-        }
-
-        .telehealth-hero h1 {
-            font-family: var(--font-heading);
-            font-size: 36px;
-            font-weight: 700;
-            color: var(--accent-dark);
-            margin-bottom: 1.5rem;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .status-badge {
-            display: inline-block;
-            background: #4DA3FF20;
-            color: var(--accent-blue);
-            padding: 0.6rem 2rem;
-            border-radius: 50px;
-            font-weight: 700;
-            font-size: 0.9rem;
-            margin-bottom: 2rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            border: 1px solid var(--accent-blue);
-        }
-
-        .detail-grid {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 4rem;
-            padding: 4rem 10%;
-            align-items: start;
-        }
-
-        .detail-content h2 {
-            font-family: var(--font-heading);
-            font-size: 36px;
-            font-weight: 700;
-            margin-bottom: 2rem;
-            color: var(--accent-dark);
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .detail-content p {
-            font-size: 18px;
-            line-height: 1.9;
-            letter-spacing: 1.4px;
-            color: var(--text-main);
-            margin-bottom: 2rem;
-        }
-
-        .tech-box {
-            background: var(--white);
-            padding: 3.5rem;
-            border-radius: 30px;
-            box-shadow: 0 20px 50px rgba(16, 40, 94, 0.08);
-            border: 1px solid var(--border-color);
-            position: sticky;
-            top: 120px;
-        }
-
-        .tech-box h3 {
-            font-family: var(--font-heading);
-            font-size: 28px;
-            font-weight: 700;
-            color: var(--accent-dark);
-            margin-bottom: 2rem;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .tech-feature {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            margin-bottom: 2.5rem;
-        }
-
-        .tech-feature i {
-            font-size: 2.5rem;
-            color: var(--accent-blue);
-            width: 50px;
-        }
-
-        .tech-feature-text h4 {
-            font-family: var(--font-heading);
-            font-size: 28px;
-            font-weight: 700;
-            color: var(--accent-dark);
-            margin-bottom: 0.3rem;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .tech-feature-text p {
-            font-size: 0.95rem;
-            color: var(--text-main);
-            margin: 0;
-            opacity: 0.8;
-        }
-
-        .abstract-section {
-            background: linear-gradient(135deg, var(--white) 0%, var(--secondary-bg) 100%);
-            color: var(--text-main);
-            padding: 8rem 10%;
-            border-radius: 40px;
-            margin: 6rem 5%;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 30px 60px rgba(16, 40, 94, 0.05);
-        }
-
-        .abstract-section h2 {
-            font-family: var(--font-heading);
-            font-size: 36px;
-            font-weight: 700;
-            color: var(--accent-dark);
-            margin-bottom: 2.5rem;
-            text-align: center;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .abstract-text {
-            font-size: 18px;
-            line-height: 2.1;
-            letter-spacing: 1.4px;
-            color: var(--text-main);
-            text-align: justify;
-            max-width: 100%;
-        }
-
-        .back-nav {
-            padding: 3rem 10% 0;
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.8rem;
-            color: var(--accent-dark);
-            text-decoration: none;
-            font-weight: 700;
-            transition: var(--transition);
-        }
-
-        .back-link:hover {
-            color: var(--accent-blue);
-            transform: translateX(-8px);
-        }
-
-        @media screen and (max-width: 1024px) {
-            .detail-grid {
-                grid-template-columns: 1fr;
-                gap: 3rem;
-            }
-
-            .abstract-text {
-                column-count: 1;
-            }
-        }
-
-        @media screen and (max-width: 768px) {
-            .telehealth-hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .detail-grid,
-            .abstract-section {
-                padding: 3rem 5%;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multimodal AI Telehealth Platform | Gracy V</title>
+  <meta name="description" content="Architecture overview of Gracy V's MCA final-year Multimodal AI Telehealth Platform built with Python, Flask, TensorFlow, and MySQL.">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="logo">GRACY V.</div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="skills.html">Skills</a></li>
-                <li><a href="index.html#education">Education</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="burger">
-                <div class="line1"></div>
-                <div class="line2"></div>
-                <div class="line3"></div>
-            </div>
-        </nav>
-    </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <main class="page-container">
-        <div class="back-nav">
-            <a href="projects.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark">Gracy V.</a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html#experience" class="nav-link">Experience</a>
+        <a href="index.html#projects" class="nav-link is-active">Projects</a>
+        <a href="index.html#skills" class="nav-link">Skills</a>
+        <a href="index.html#education" class="nav-link">Education</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="resume.html" class="btn btn-primary header-resume-btn">
+          Resume
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="index.html#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="index.html#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="index.html#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="index.html#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <a href="resume.html" class="btn btn-primary" style="width: 100%;">
+        View Resume
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="subpage-hero">
+      <div class="container">
+        <a href="index.html#projects" class="back-link">&larr; Back to Portfolio</a>
+        <p class="section-eyebrow">MCA Final-Year Project &middot; Python &middot; Flask &middot; TensorFlow &middot; MySQL</p>
+        <h1 class="section-title">Multimodal AI Telehealth Platform</h1>
+        <p class="section-subtitle">
+          Remote healthcare consultation platform combining speech-to-text symptom entry, clinical NLP, emotional cue analysis, and specialist matching.
+        </p>
+        <div style="margin-top: 24px;">
+          <a href="https://github.com/gracy140804/multimodel_ai_telehealth" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            View GitHub Repository &#8599;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section is-tinted">
+      <div class="container credentials-grid">
+        <div>
+          <h2 class="section-title" style="font-size: 1.65rem; margin-bottom: 16px;">The Challenge</h2>
+          <p class="hero-lead" style="margin-bottom: 32px;">
+            Standard telehealth platforms often miss subtle emotional cues during remote consultations and lack intelligent mechanisms to match patients with the most suitable medical specialists.
+          </p>
+
+          <h2 class="section-title" style="font-size: 1.65rem; margin-bottom: 16px;">The Solution</h2>
+          <p class="hero-lead" style="margin-bottom: 32px;">
+            This system fuses emotional, vocal, and clinical text signals in real time to form a multimodal patient profile, pairing patients with specialists aligned to both their medical symptoms and comfort level while supporting appointments, prescriptions, and reminders across Patient, Doctor, and Admin roles.
+          </p>
+
+          <h2 class="section-title" style="font-size: 1.65rem; margin-bottom: 16px;">Project Abstract</h2>
+          <p style="color: var(--ink-secondary); line-height: 1.75; max-width: 66ch;">
+            After login, the platform captures facial expressions to interpret emotional states using a Multimodal Emotion Transformer (MET). Spoken symptom responses are transcribed via Conformer speech-to-text and analyzed with Med-BERT to extract medical intent and symptoms. These combined indicators feed a Neural Collaborative Filtering (NCF) recommendation engine to connect patients with appropriate specialists for teleconsultations.
+          </p>
         </div>
 
-        <section class="telehealth-hero">
-            <span class="status-badge">MCA Project</span>
-            <h1>Multimodal AI Telehealth Platform</h1>
-            <p style="font-size: 1.3rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto 1.5rem;">
-                Revolutionizing remote healthcare through speech-to-text symptom entry, specialist matching, doctor appointments, and AI-driven clinical cue analysis.
-            </p>
-            <a href="https://github.com/gracy140804/multimodel_ai_telehealth" target="_blank" rel="noopener noreferrer" class="btn primary-btn" style="display: inline-flex; align-items: center; gap: 0.5rem;"><i class="fab fa-github"></i> View GitHub Repository</a>
-        </section>
-
-        <section class="detail-grid">
-            <div class="detail-content">
-                <h2>The Challenge</h2>
-                <p>Current telehealth systems often fall short in understanding a patient's emotional state during
-                    virtual interactions. They lack intelligent mechanisms to recommend the most suitable providers,
-                    creating gaps in personalization and holistic care delivery.</p>
-
-                <h2>Our Solution</h2>
-                <p>This project introduces an AI-driven system capable of analyzing emotional, behavioral, and clinical
-                    cues in real-time. By fusing multimodal data, we build a comprehensive profile that represents both
-                    emotional and physical indicators, ensuring patients are matched with specialists who best fit their
-                    medical requirements and emotional comfort levels.</p>
-
-                <h2>Key Architectures</h2>
-                <ul style="list-style: none; padding: 0;">
-                    <li style="margin-bottom: 1.5rem;">
-                        <strong style="color: var(--primary-color);">Multimodal Emotion Transformer (MET):</strong>
-                        Interpret emotional states by automatically capturing facial expressions post-login.
-                    </li>
-                    <li style="margin-bottom: 1.5rem;">
-                        <strong style="color: var(--primary-color);">Conformer Architecture:</strong>
-                        Processes spoken responses through highly accurate speech-to-text conversion.
-                    </li>
-                    <li style="margin-bottom: 1.5rem;">
-                        <strong style="color: var(--primary-color);">Med-BERT:</strong>
-                        A domain-specific language model designed to extract medical meaning and identify symptoms.
-                    </li>
-                </ul>
+        <aside class="credentials-sidebar">
+          <div class="credential-block">
+            <h3 class="credential-block-title">Core Architecture</h3>
+            <div class="credential-rows">
+              <div class="credential-row">
+                <span class="credential-name">Emotion AI</span>
+                <span class="credential-detail">Multimodal Emotion Transformer</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">Speech Processing</span>
+                <span class="credential-detail">Conformer (STT)</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">Clinical NLP</span>
+                <span class="credential-detail">Med-BERT Analysis</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">Recommendations</span>
+                <span class="credential-detail">Neural Collaborative Filtering</span>
+              </div>
             </div>
+          </div>
 
-            <aside class="tech-box">
-                <h3>Technical Stack</h3>
-                <div class="tech-feature">
-                    <i class="fas fa-brain"></i>
-                    <div class="tech-feature-text">
-                        <h4>Emotion AI</h4>
-                        <p>Multimodal Emotion Transformer (MET)</p>
-                    </div>
-                </div>
-                <div class="tech-feature">
-                    <i class="fas fa-microphone-alt"></i>
-                    <div class="tech-feature-text">
-                        <h4>Speech Processing</h4>
-                        <p>Conformer Architecture (STT)</p>
-                    </div>
-                </div>
-                <div class="tech-feature">
-                    <i class="fas fa-stethoscope"></i>
-                    <div class="tech-feature-text">
-                        <h4>Clinical NLP</h4>
-                        <p>Med-BERT Sentiment Analysis</p>
-                    </div>
-                </div>
-                <div class="tech-feature">
-                    <i class="fas fa-users-cog"></i>
-                    <div class="tech-feature-text">
-                        <h4>Recommendation Engine</h4>
-                        <p>Neural Collaborative Filtering (NCF)</p>
-                    </div>
-                </div>
-            </aside>
-        </section>
-
-        <section class="abstract-section">
-            <h2>Project Abstract</h2>
-            <div class="abstract-text">
-                Telehealth has expanded remote access to healthcare, allowing patients to connect with providers from
-                anywhere. However, current systems still fall short in understanding a patient’s emotional state during
-                virtual interactions. They also lack intelligent mechanisms to recommend the most suitable doctor. This
-                creates gaps in personalization and holistic care delivery. To overcome these limitations, this project
-                introduces an AI-driven telehealth system capable of analyzing emotional, behavioral, and clinical cues
-                in real time. After the patient logs in, the platform automatically captures facial expressions and
-                interprets emotional states using the Multimodal Emotion Transformer (MET). The system then asks
-                symptom-based questions, and the patient’s spoken responses are processed through the Conformer
-                architecture for highly accurate speech-to-text conversion. The generated text is analyses using
-                Med-BERT, a domain-specific language model designed to extract medical meaning, identify symptoms, and
-                understand the patient’s clinical context. In addition, the system continuously monitors emotional
-                fluctuations throughout the interaction, enabling deeper insights into the patient’s psychological
-                state. The analyzed data is fused to build a comprehensive multimodal profile that represents both
-                emotional and physical indicators. Based on this combined understanding, the system uses Neural
-                Collaborative Filtering (NCF) to deliver highly personalized doctor recommendations. This ensures
-                patients are matched with specialists who best fit their medical requirements and emotional comfort
-                levels. The platform also incorporates secure communication and real-time response assessment for
-                seamless teleconsultations, while its feedback-learning mechanism continuously improves recommendation
-                accuracy. Ultimately, the system elevates remote healthcare by providing a more empathetic, precise, and
-                user-centered telehealth experience.
+          <div class="credential-block">
+            <h3 class="credential-block-title">Implementation Stack</h3>
+            <div class="credential-rows">
+              <div class="credential-row">
+                <span class="credential-name">Backend</span>
+                <span class="credential-detail">Python &middot; Flask</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">Machine Learning</span>
+                <span class="credential-detail">TensorFlow &middot; Scikit-learn</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">Database</span>
+                <span class="credential-detail">MySQL</span>
+              </div>
+              <div class="credential-row">
+                <span class="credential-name">User Roles</span>
+                <span class="credential-detail">Patient &middot; Doctor &middot; Admin</span>
+              </div>
             </div>
-        </section>
-    </main>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
 
-    <button id="scrollTopBtn" title="Scroll to Top"><i class="fas fa-arrow-up"></i></button>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Gracy V. Chennai, India.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="wordpress-projects.html">All Case Studies</a>
+        <a href="/assets/aistudio/Gracy_V_Resume_ee27b7e2.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      </div>
+    </div>
+  </footer>
 
-    <footer>
-        <p>&copy; 2026 Gracy V. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 
 </html>
